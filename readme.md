@@ -31,6 +31,7 @@ I build fast, type-safe web apps — and the tools behind them.
 | :-- | :-- | :-- |
 | 🎐&nbsp;**[Furin](https://github.com/Teyik0/furin)** | React meta-framework on Elysia & Bun — file-based routing, SSR / SSG / ISR, full TypeScript inference | Bun · Elysia · React |
 | 🧈&nbsp;**[Tofu](https://github.com/Teyik0/tofu)** | Desktop torrent client with real transfer stats and built-in anime tracking | Bun · React · Furin · Electrobun |
+| 🦎&nbsp;**[ZigTorrent](https://github.com/Teyik0/zigtorrent)** | BitTorrent engine from scratch in Zig — zero runtime allocations, Bun FFI / Node-API / WASM bindings and a typed TS SDK | Zig · Bun · TypeScript |
 | 🐍&nbsp;**[Ultrapyup](https://github.com/Teyik0/ultrapyup)** | Zero-config, AI-ready Python toolkit to build and ship code faster | Python · uv |
 
 ### ⚡ About me
