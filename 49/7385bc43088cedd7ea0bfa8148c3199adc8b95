@@ -1,0 +1,19 @@
+readme.md
+  s_320d291170f49f::t_73f7b312e80c51 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "497385bc43088cedd7ea0bfa8148c3199adc8b95",
+  "prompts": {},
+  "sessions": {
+    "s_320d291170f49f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "99ee2adb-2f82-42bb-8e40-53bf695a2913",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "teyik0 <teyik0.fr@icloud.com>"
+    }
+  }
+}
